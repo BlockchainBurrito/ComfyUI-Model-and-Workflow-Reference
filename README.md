@@ -8,6 +8,7 @@ A reference for ComfyUI Windows portable users, including model files, component
 | --- | --- | --- |
 | **ComfyUI Model and Workflow Reference** | [Read the complete guide](ComfyUI_Model_and_Workflow_Reference.md) | [Download Word (.docx)](ComfyUI_Model_and_Workflow_Reference.docx?raw=true) |
 | **ComfyUI Model Catalog** | [Browse all 567 model entries](ComfyUI_Model_Catalog.md) | [Download Markdown (.md)](ComfyUI_Model_Catalog.md?raw=true) |
+| **ComfyUI Model Catalog by Family** | [Browse model families, component groups, and hardware requirements](ComfyUI_Model_Catalog_By_Family.md) | [Download Markdown (.md)](ComfyUI_Model_Catalog_By_Family.md?raw=true) |
 
 ## Workflow guide
 
@@ -26,6 +27,14 @@ Learn how to:
 The catalog contains 567 entries grouped by model type. Each entry lists its model name, base model, model card, type, model base, path, filename and size.
 
 [Open the model catalog](ComfyUI_Model_Catalog.md)
+
+## Model catalog by family
+
+The same 567 model entries are organized by model family, with checkpoints, diffusion models, text encoders, VAEs, LoRAs, ControlNets, and other relevant component and node groups listed under each family.
+
+Each of the 72 family and overview sections includes estimated system RAM, GPU VRAM, example graphics cards, and workload-specific considerations. Hardware figures are planning estimates, not tested minimum requirements.
+
+[Open the model catalog by family](ComfyUI_Model_Catalog_By_Family.md)
 
 ## Sources and limitations
 
