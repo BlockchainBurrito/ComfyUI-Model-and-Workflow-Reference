@@ -24,6 +24,8 @@ Windows portable edition. Use the original Word document page index to identify 
 |-------------------------------------------------------------------|----------------------------------------------------------------------|-------------------------------------------------|---------------------------------------------------|------------------------------------------|
 | **Load Checkpoint OR Load Diffusion Model + matching CLIP + VAE** | Optional compatible LoRA / patch; encode prompt; optional ControlNet | Empty latent or VAE Encode; matching dimensions | KSampler; model-appropriate settings and guidance | VAE Decode; optional upscale; Save Image |
 
+<img width="2400" height="1195" alt="image" src="https://github.com/user-attachments/assets/35b9a9ce-3982-495b-b66f-d76c7f7826be" />
+
 Core rule: the exact file contents and release instructions determine the loader. A .safetensors extension or model family alone does not establish a complete checkpoint.
 
 ## Hardware reference: what determines whether a model will run
