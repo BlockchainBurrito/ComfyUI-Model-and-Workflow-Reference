@@ -31,6 +31,10 @@ The catalog contains 567 entries grouped by model type. Each entry lists its mod
 
 - [ComfyUI documentation](https://docs.comfy.org/)
 - [ComfyUI workflow examples](https://comfyanonymous.github.io/ComfyUI_examples/)
-- [ComfyUI-Manager model registry](https://github.com/Comfy-Org/ComfyUI-Manager/blob/main/model-list.json)
+- [ComfyUI model list](https://github.com/Comfy-Org/ComfyUI-Manager/blob/main/model-list.json)
+
+ install the portable version of Comfyui if you truly want to do things locallu.
+- [Installing ConfyUI Manually "Portal"](https://github.com/Comfy-Org/ComfyUI/blob/master/docs/installation.md#windows-portable)
+- [ComfyUI-Managerl(https://github.com/Comfy-Org/ComfyUI-Manager/)
 
 The catalog is a snapshot of the supplied registry. Some exact upstream base models are not documented. Hardware planning estimates and sampler presets should be checked against the exact model version and its published workflow.
